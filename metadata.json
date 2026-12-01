@@ -1,0 +1,6 @@
+{
+  "name": "VÉRANE — Contemporary Luxury Fashion House",
+  "description": "VÉRANE is a contemporary luxury fashion house presenting architectural tailoring, monochromatic ready-to-wear, sculptural leather goods, and editorial publications.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
